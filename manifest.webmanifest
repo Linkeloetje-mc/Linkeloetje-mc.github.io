@@ -1,0 +1,10 @@
+{
+  "name": "Mama's Workout",
+  "short_name": "Mama's Workout",
+  "lang": "nl-NL",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f4ee",
+  "theme_color": "#f4efe7",
+  "icons": [{"src":"assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
